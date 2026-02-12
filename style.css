@@ -1,0 +1,75 @@
+/* ---------- ADD TO THE TOP OF YOUR EXISTING CSS ---------- */
+
+/* Background image for the whole page */
+body {
+  background: url('img.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333; /* default text color */
+}
+
+/* Keep .container design as it is */
+/* Optional: add subtle semi-transparent background for readability */
+.container {
+  background: rgba(255, 255, 255, 0.85); /* keeps form readable */
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Optional: make inputs stand out */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+
+nav {
+  background: #111;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #0056b3;
+}
